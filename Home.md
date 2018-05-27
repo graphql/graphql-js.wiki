@@ -1,4 +1,4 @@
-#Welcome to the graphql-js wiki!
+# Welcome to the graphql-js wiki!
 
 [YouTube videos on GraphQL by Facebook](https://www.youtube.com/watch?v=WQLzZf34FJ8)
 https://youtu.be/cr4QB3j8qFc
